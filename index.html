@@ -1,1 +1,272 @@
 
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[상품명: 예) 국산 햇 고춧가루 3kg] - 산지직송 판매</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 16px;
+      background-color: #f4f1ea;
+      font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+      display: flex;
+      justify-content: center;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 430px;
+      background-color: #ffffff;
+      border-radius: 22px;
+      padding: 24px 20px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.07);
+      box-sizing: border-box;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: #fff2e8;
+      color: #d9480f;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 20px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: 25px;
+      margin: 0 0 8px 0;
+      color: #2b2118;
+      letter-spacing: -0.5px;
+    }
+
+    .subtitle {
+      font-size: 15px;
+      color: #5c4d3c;
+      line-height: 1.6;
+      margin: 0 0 20px 0;
+    }
+
+    /* 핵심 특징 카드 */
+    .point-box {
+      background-color: #faf7f2;
+      border-left: 4px solid #d9480f;
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 18px;
+    }
+
+    .point-title {
+      font-weight: 700;
+      font-size: 15px;
+      color: #2b2118;
+      margin-bottom: 6px;
+    }
+
+    .point-list {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 13.5px;
+      color: #5c4d3c;
+      line-height: 1.7;
+    }
+
+    /* 수량 및 가격 계산 영역 */
+    .order-box {
+      background-color: #f8f9fa;
+      border: 1px solid #e9ecef;
+      border-radius: 16px;
+      padding: 18px 16px;
+      margin-bottom: 18px;
+    }
+
+    .section-label {
+      font-size: 15px;
+      font-weight: 700;
+      color: #2b2118;
+      margin: 0 0 10px 0;
+    }
+
+    .qty-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .qty-btn {
+      padding: 12px 6px;
+      border: 1.5px solid #dee2e6;
+      border-radius: 10px;
+      background-color: #ffffff;
+      font-size: 14px;
+      font-weight: 700;
+      color: #495057;
+      cursor: pointer;
+    }
+
+    .qty-btn.active {
+      border-color: #d9480f;
+      background-color: #fff4e6;
+      color: #d9480f;
+    }
+
+    .price-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 12px;
+      border-top: 1px dashed #ced4da;
+    }
+
+    .price-label {
+      font-size: 14px;
+      color: #495057;
+      font-weight: 600;
+    }
+
+    .total-price {
+      font-size: 22px;
+      font-weight: 800;
+      color: #d9480f;
+    }
+
+    .shipping-note {
+      font-size: 12.5px;
+      color: #2b8a3e;
+      text-align: right;
+      margin-top: 4px;
+      font-weight: 600;
+    }
+
+    /* 버튼 스타일 */
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 15px 0;
+      margin-bottom: 10px;
+      text-align: center;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 15px;
+      border-radius: 12px;
+      border: none;
+      cursor: pointer;
+      box-sizing: border-box;
+    }
+
+    .btn-copy {
+      background-color: #d9480f;
+      color: #ffffff;
+    }
+
+    .btn-sms {
+      background-color: #2b8a3e;
+      color: #ffffff;
+    }
+
+    .btn-call {
+      background-color: #3d2b1f;
+      color: #ffffff;
+      margin-bottom: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <span class="badge">🌾 주문 즉시 정성껏 준비 · 3kg 대용량</span>
+    <h1>[상품명: 예) 국산 햇 고춧가루 3kg]</h1>
+    <p class="subtitle">
+      [한 줄 소개: 예) 깨끗하게 세척하고 정성껏 빻아 향과 색이 살아있는 신선한 3kg 가루입니다.]
+    </p>
+
+    <div class="point-box">
+      <div class="point-title">✨ 이 가루가 특별한 이유</div>
+      <ul class="point-list">
+        <li><strong>원산지:</strong> [예: 국내산 100%]</li>
+        <li><strong>규격 및 중량:</strong> 1포 3kg 실속 포장</li>
+        <li><strong>특징:</strong> [예: 당일 제분 / 이물질 선별 완료 / 위생 지퍼백 포장]</li>
+        <li><strong>보관 방법:</strong> [예: 직사광선을 피해 서늘한 곳 또는 냉동 보관]</li>
+      </ul>
+    </div>
+
+    <div class="order-box">
+      <p class="section-label">📦 구매 수량 선택 (1포 = 3kg)</p>
+      <div class="qty-grid">
+        <button class="qty-btn active" onclick="selectQty(1, this)">1포 (3kg)</button>
+        <button class="qty-btn" onclick="selectQty(2, this)">2포 (6kg)</button>
+        <button class="qty-btn" onclick="selectQty(3, this)">3포 (9kg)</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price-label">총 주문 예상 금액</span>
+        <span class="total-price" id="totalPrice">50,000원</span>
+      </div>
+      <div class="shipping-note" id="shippingNote">🚚 3kg 대용량 무료배송</div>
+    </div>
+
+    <button class="btn btn-copy" onclick="copyOrderForm()">
+      📋 주문 양식 복사하기 (카톡·문자 붙여넣기용)
+    </button>
+
+    <a href="sms:010-0000-0000" class="btn btn-sms">
+      💬 문자로 바로 주문하기
+    </a>
+
+    <a href="tel:010-0000-0000" class="btn btn-call">
+      📞 전화 문의 및 대량 주문 (010-0000-0000)
+    </a>
+  </div>
+
+  <script>
+    // 1포(3kg) 기본 가격 설정 (숫자만 수정하면 자동 계산됩니다)
+    const unitPrice = 50000;
+    const productName = "[상품명: 예) 국산 햇 고춧가루 3kg]";
+    let currentQty = 1;
+
+    function selectQty(qty, btnElement) {
+      currentQty = qty;
+
+      // 모든 버튼의 선택 표시 제거 후 누른 버튼만 강조
+      const buttons = document.querySelectorAll('.qty-btn');
+      buttons.forEach(btn => btn.classList.remove('active'));
+      btnElement.classList.add('active');
+
+      // 총 금액 계산 및 화면 표시
+      const total = unitPrice * currentQty;
+      document.getElementById('totalPrice').innerText = total.toLocaleString() + "원";
+    }
+
+    function copyOrderForm() {
+      const total = (unitPrice * currentQty).toLocaleString();
+      const orderText =
+        `[3kg 가루 주문서]\n` +
+        `• 상품명: ${productName}\n` +
+        `• 주문수량: ${currentQty}포 (${currentQty * 3}kg)\n` +
+        `• 예상금액: ${total}원\n` +
+        `• 받으실 분 성함: \n` +
+        `• 연락처: \n` +
+        `• 받으실 주소: `;
+
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(orderText).then(() => {
+          alert("주문 양식이 복사되었습니다! 문자나 카카오톡에 붙여넣어 보내주세요.");
+        });
+      } else {
+        const temp = document.createElement("textarea");
+        temp.value = orderText;
+        document.body.appendChild(temp);
+        temp.select();
+        document.execCommand("copy");
+        document.body.removeChild(temp);
+        alert("주문 양식이 복사되었습니다! 문자나 카카오톡에 붙여넣어 보내주세요.");
+      }
+    }
+  </script>
+
+</body>
+</html>
