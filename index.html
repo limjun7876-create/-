@@ -187,9 +187,9 @@
     <div class="point-box">
       <div class="point-title">✨ 이 가루가 특별한 이유</div>
       <ul class="point-list">
-        <li><strong>원산지:</strong> [예: 국내산 100%]</li>
-        <li><strong>규격 및 중량:</strong> 1포 3kg 실속 포장</li>
-        <li><strong>특징:</strong> [예: 당일 제분 / 이물질 선별 완료 / 위생 지퍼백 포장]</li>
+        <li><strong>원산지:</strong> [수입산(중국) 100%]</li>
+        <li><strong>규격 및 중량:</strong> 3kg 실속 포장</li>
+        <li><strong>특징:</strong> [ 이물질 선별 완료 ]</li>
         <li><strong>보관 방법:</strong> [예: 직사광선을 피해 서늘한 곳 또는 냉동 보관]</li>
       </ul>
     </div>
@@ -197,16 +197,16 @@
     <div class="order-box">
       <p class="section-label">📦 구매 수량 선택 (1포 = 3kg)</p>
       <div class="qty-grid">
-        <button class="qty-btn active" onclick="selectQty(1, this)">1포 (3kg)</button>
-        <button class="qty-btn" onclick="selectQty(2, this)">2포 (6kg)</button>
-        <button class="qty-btn" onclick="selectQty(3, this)">3포 (9kg)</button>
+        <button class="qty-btn active" onclick="selectQty(1, this)">1봉지 (3kg)</button>
+        <button class="qty-btn" onclick="selectQty(2, this)">2봉지 (6kg)</button>
+        <button class="qty-btn" onclick="selectQty(3, this)">3봉자 (9kg)</button>
       </div>
 
       <div class="price-row">
         <span class="price-label">총 주문 예상 금액</span>
         <span class="total-price" id="totalPrice">50,000원</span>
       </div>
-      <div class="shipping-note" id="shippingNote">🚚 3kg 대용량 무료배송</div>
+      <div class="shipping-note" id="shippingNote">🚚 10kg 이상 대용량 무료배송</div>
     </div>
 
     <button class="btn btn-copy" onclick="copyOrderForm()">
@@ -223,9 +223,9 @@
   </div>
 
   <script>
-    // 1포(3kg) 기본 가격 설정 (숫자만 수정하면 자동 계산됩니다)
+    // 1봉지(3kg) 기본 가격 설정 (숫자만 수정하면 자동 계산됩니다)
     const unitPrice = 50000;
-    const productName = "[상품명: 예) 국산 햇 고춧가루 3kg]";
+    const productName = "[상품명: 들깨칼국수용 들깨가루 3kg]";
     let currentQty = 1;
 
     function selectQty(qty, btnElement) {
